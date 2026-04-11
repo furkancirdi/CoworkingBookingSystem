@@ -361,15 +361,3 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
-
-# --- Furkan'ın Özel Eklemeleri ---
-
-# SQLite veritabanı dosyalarını engelle
-*.db
-*.db-shm
-*.db-wal
-
-# Eğer veritabanı dosyanın uzantısı yoksa (UsersDB gibi), 
-# direkt ismini de ekleyebilirsin:
-UsersDB
-CoworkingDB.db
