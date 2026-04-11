@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="CORE/CORE.csproj" />
+  <Project Path="Coworking.API/Coworking.API.csproj" />
+  <Project Path="Coworking.APP/Coworking.APP.csproj" Id="953accab-1d0e-4938-a709-67be585dead0" />
+  <Project Path="CoworkingBookingSystem.ServiceDefaults/CoworkingBookingSystem.ServiceDefaults.csproj" />
+  <Project Path="Users.API/Users.API.csproj" />
+  <Project Path="Users.APP/Users.APP.csproj" />
+</Solution>
