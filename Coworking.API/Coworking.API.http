@@ -1,6 +1,6 @@
 @Coworking.API_HostAddress = http://localhost:5139
 
-GET {{Coworking.API_HostAddress}}/weatherforecast/
+GET {{Coworking.API_HostAddress}}/api/Branches/
 Accept: application/json
 
 ###

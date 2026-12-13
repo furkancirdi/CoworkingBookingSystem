@@ -66,11 +66,7 @@ dotnet run --project Coworking.API
 dotnet run --project Users.API
 ```
 
-The Coworking API listens on `http://localhost:5139` and the Users API on `http://localhost:5265` by default. The SQLite files are already in the repo, so there is nothing to set up. To create the coworking database from scratch, delete `CoworkingDB.db` and run:
-
-```
-dotnet ef database update --project Coworking.APP --startup-project Coworking.API
-```
+The Coworking API listens on `http://localhost:5139` and the Users API on `http://localhost:5265` by default. There is nothing to set up for the databases: on startup each API applies its EF Core migrations, which creates the SQLite file the first time. The database files are not committed, so a fresh clone starts empty.
 
 ## What is not done yet
 

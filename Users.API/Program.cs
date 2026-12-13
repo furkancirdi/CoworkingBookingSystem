@@ -23,6 +23,12 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
+// Create or update the database from the migrations
+using (var scope = app.Services.CreateScope())
+{
+    scope.ServiceProvider.GetRequiredService<DbContext>().Database.Migrate();
+}
+
 //app.MapDefaultEndpoints();
 
 // Configure the HTTP request pipeline.

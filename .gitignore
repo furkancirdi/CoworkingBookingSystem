@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Local SQLite databases (created from migrations on startup)
+*.db
+*.db-shm
+*.db-wal
+Users.API/UsersDB
+Users.API/UsersDB-shm
+Users.API/UsersDB-wal
